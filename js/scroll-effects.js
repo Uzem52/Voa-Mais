@@ -105,10 +105,49 @@ function setupJourneyPlane() {
   update();
 }
 
+function setupAboutReveal() {
+  const section = document.querySelector(".section-about");
+  if (!section) return;
+
+  const revealElements = [
+    section.querySelector(".about-copy .eyebrow"),
+    section.querySelector(".about-copy h2"),
+    section.querySelector(".about-lead"),
+    section.querySelector(".about-description"),
+    section.querySelector(".about-ods"),
+    section.querySelector(".about-visual img")
+  ].filter(Boolean);
+
+  revealElements.forEach((element) => element.classList.add("about-reveal"));
+
+  if (reducedMotion.matches || !("IntersectionObserver" in window)) {
+    section.classList.add("is-visible", "is-settled");
+    return;
+  }
+
+  let settledTimer = null;
+  const observer = new IntersectionObserver((entries, currentObserver) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+
+      section.classList.add("is-visible");
+      currentObserver.unobserve(entry.target);
+
+      settledTimer = window.setTimeout(() => {
+        section.classList.add("is-settled");
+        settledTimer = null;
+      }, 1050);
+    });
+  }, { threshold: 0.18, rootMargin: "0px 0px -7% 0px" });
+
+  observer.observe(section);
+}
+
 export function setupScrollEffects() {
   setupReveal();
   setupParallax();
   setupJourneyPlane();
+  setupAboutReveal();
 }
 
 setupScrollEffects();

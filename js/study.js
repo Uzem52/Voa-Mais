@@ -1,8 +1,6 @@
-import { setupSoundControl, playNotificationSound } from "./sounds.js";
+import { playNotificationSound } from "./sounds.js";
 import "./scroll-effects.js";
 import "./icon-pop.js";
-
-setupSoundControl();
 
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#primary-nav");

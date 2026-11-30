@@ -14,14 +14,19 @@
   <script type="module" src="js/concursos.js"></script>
 </head>
 <body>
-  <svg class="svg-library" aria-hidden="true"><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol></svg>
+  <svg class="svg-library" aria-hidden="true"><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol></svg>
   <header class="site-header"><div class="container header-inner">
     <a class="brand" href="index.html" aria-label="VoaMais, início"><span class="brand-mark">v<span>+</span></span><span>voa<span>mais</span></span></a>
     <button class="menu-toggle icon-button" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-nav"><svg class="icon"><use href="#i-menu"/></svg></button>
     <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal">
-      <a href="index.html">Início</a><a href="https://www.ev.org.br/" target="_blank" rel="noopener noreferrer">Cursos</a><a href="https://www.gov.br/mec/" target="_blank" rel="noopener noreferrer">Bolsas</a><a href="https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem" target="_blank" rel="noopener noreferrer">Vestibulares</a><a href="https://www.gov.br/mec/pt-br/assuntos/ept/rede-federal" target="_blank" rel="noopener noreferrer">IFs</a><a href="https://portal.ciee.org.br/" target="_blank" rel="noopener noreferrer">Trabalho</a><a href="concursos.html" aria-current="page">Concursos Públicos</a><a href="index.html#metodos">Ferramentas</a><a href="index.html#sobre">Sobre</a>
+      <a href="index.html">Início</a>
+      <a href="cursos.html">Cursos</a>
+      <a href="https://www.gov.br/mec/" target="_blank" rel="noopener noreferrer">Bolsas</a>
+      <a href="concursos.html" aria-current="page">Concursos</a>
+      <a href="index.html#metodos">Ferramentas</a>
+      <a href="index.html#sobre">Sobre</a>
     </nav>
-    <div class="header-actions"><a class="icon-button" href="index.html#busca" aria-label="Ir para a pesquisa">⌕</a></div>
+    <div class="header-actions"><a class="icon-button search-trigger" href="index.html#busca" aria-label="Ir para a pesquisa"><svg class="icon"><use href="#i-search"/></svg></a></div>
   </div></header>
   <main class="concursos-page"><div class="container">
     <a class="study-back" href="index.html">← Voltar para o VoaMais</a>

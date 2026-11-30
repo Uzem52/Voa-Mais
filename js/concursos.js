@@ -49,8 +49,13 @@ function normalize(value) {
 }
 
 function numericSalary(value) {
-  const parsed = Number(String(value).replace(/[^\d,]/g, "").replace(/\./g, "").replace(",", "."));
-  return Number.isFinite(parsed) ? parsed : 0;
+  const normalized = String(value || "")
+    .replace(/\./g, "")
+    .replace(/,/g, ".")
+    .replace(/[^0-9.]/g, " ");
+  const values = normalized.match(/\d+(?:\.\d+)?/g);
+  if (!values || !values.length) return 0;
+  return Math.max(...values.map((item) => Number(item)).filter(Number.isFinite));
 }
 
 function dateValue(value) {

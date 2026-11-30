@@ -85,8 +85,6 @@ export function setupSoundControl() {
   headerActions.append(control);
 }
 
-setupSoundControl();
-
 document.addEventListener("click", (event) => {
   const target = event.target.closest("button, a, input[type='radio'], input[type='checkbox'], select, summary, [role='button'], .profile-option");
   if (!target || target.disabled || target.closest("[data-sound-control]")) return;

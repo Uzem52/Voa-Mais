@@ -5,9 +5,6 @@ import "./profile-validation.js";
 import "./plan-storage.js";
 import "./scroll-effects.js";
 import "./icon-pop.js";
-import { setupSoundControl } from "./sounds.js";
-
-setupSoundControl();
 
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#primary-nav");

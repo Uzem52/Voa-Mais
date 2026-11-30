@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plataformas e instituições com cursos gratuitos para aprender e desenvolver novas habilidades.">
+  <title>Cursos gratuitos | VoaMais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/cursos.css">
+  <script type="module" src="js/cursos.js"></script>
+</head>
+<body class="courses-page">
+  <svg class="svg-library" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="VoaMais, início"><span class="brand-mark" aria-hidden="true">v<span>+</span></span><span>voa<span>mais</span></span></a>
+      <button class="menu-toggle icon-button" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="cursos.html" aria-current="page">Cursos</a>
+        <a href="https://www.gov.br/mec/" target="_blank" rel="noopener noreferrer">Bolsas</a>
+        <a href="concursos.html">Concursos</a>
+        <a href="index.html#metodos">Ferramentas</a>
+        <a href="index.html#sobre">Sobre</a>
+      </nav>
+      <div class="header-actions"><a class="icon-button search-trigger" href="index.html#busca" aria-label="Ir para a pesquisa"><svg class="icon"><use href="#i-search"/></svg></a></div>
+    </div>
+  </header>
+
+  <main class="courses-page-main">
+    <div class="container">
+      <a class="study-back" href="index.html">← Voltar para o VoaMais</a>
+
+      <header class="courses-hero">
+        <p class="eyebrow">Aprendizado e desenvolvimento</p>
+        <h1>Seu próximo aprendizado começa aqui.</h1>
+        <p>Conheça instituições que oferecem cursos gratuitos e encontre novas oportunidades para desenvolver suas habilidades, ampliar seus conhecimentos e construir seu futuro.</p>
+      </header>
+
+      <section class="courses-catalog" aria-labelledby="courses-catalog-title">
+        <div class="courses-section-heading">
+          <div>
+            <p class="eyebrow">Escolha uma plataforma</p>
+            <h2 id="courses-catalog-title">Instituições que oferecem cursos gratuitos</h2>
+          </div>
+          <p>Explore diferentes plataformas de ensino e encontre cursos em diversas áreas do conhecimento.</p>
+        </div>
+
+        <div class="course-grid">
+          <article class="course-card">
+            <div class="course-logo" aria-label="Fundação Bradesco">
+              <img src="https://www.google.com/s2/favicons?domain=ev.org.br&sz=128" alt="" width="46" height="46">
+              <span class="course-logo-text">Fundação Bradesco</span>
+            </div>
+            <h3>Fundação Bradesco</h3>
+            <p>Cursos gratuitos em diferentes áreas do conhecimento e formação profissional.</p>
+            <a class="course-button" href="https://www.ev.org.br/" target="_blank" rel="noopener noreferrer">Conhecer cursos <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-logo" aria-label="Santander Open Academy">
+              <img src="https://assets.santanderopenacademy.com/images/logos/logo-santander.png" alt="Santander Open Academy" width="46" height="46">
+            </div>
+            <h3>Santander Open Academy</h3>
+            <p>Cursos de tecnologia, negócios e habilidades profissionais.</p>
+            <a class="course-button" href="https://www.santanderopenacademy.com/pt_br/index.html" target="_blank" rel="noopener noreferrer">Explorar plataforma <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-logo" aria-label="Eskada UEMA">
+              <img src="https://eskadauema.com/theme/eskada/pix/eskada-white.png" alt="Eskada UEMA" width="46" height="46">
+            </div>
+            <h3>Eskada UEMA</h3>
+            <p>Cursos de formação e desenvolvimento profissional.</p>
+            <a class="course-button" href="https://eskadauema.com/" target="_blank" rel="noopener noreferrer">Conhecer cursos <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-logo" aria-label="Fiocruz">
+              <img src="https://www.google.com/s2/favicons?domain=fiocruz.br&sz=128" alt="" width="46" height="46">
+              <span class="course-logo-text">Fiocruz</span>
+            </div>
+            <h3>Fiocruz</h3>
+            <p>Cursos de saúde, ciência e educação.</p>
+            <a class="course-button" href="https://campusvirtual.fiocruz.br/" target="_blank" rel="noopener noreferrer">Explorar plataforma <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-logo" aria-label="Khan Academy">
+              <img src="https://www.google.com/s2/favicons?domain=khanacademy.org&sz=128" alt="" width="46" height="46">
+              <span class="course-logo-text">Khan Academy</span>
+            </div>
+            <h3>Khan Academy</h3>
+            <p>Cursos de matemática, ciências e computação.</p>
+            <a class="course-button" href="https://pt.khanacademy.org/" target="_blank" rel="noopener noreferrer">Conhecer cursos <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-logo course-logo-video" aria-label="Curso em Vídeo">
+              <img src="https://www.google.com/s2/favicons?domain=cursoemvideo.com&sz=128" alt="" width="46" height="46">
+              <span class="course-logo-text">Curso em Vídeo</span>
+            </div>
+            <h3>Curso em Vídeo</h3>
+            <p>Cursos de programação e desenvolvimento web.</p>
+            <a class="course-button" href="https://www.cursoemvideo.com/" target="_blank" rel="noopener noreferrer">Explorar plataforma <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-logo" aria-label="SEBRAE">
+              <img src="https://www.google.com/s2/favicons?domain=sebrae.com.br&sz=128" alt="" width="46" height="46">
+              <span class="course-logo-text">SEBRAE</span>
+            </div>
+            <h3>SEBRAE</h3>
+            <p>Cursos de empreendedorismo, gestão e negócios.</p>
+            <a class="course-button" href="https://sp.loja.sebrae.com.br/cursos/cursos-online" target="_blank" rel="noopener noreferrer">Conferir oportunidades <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-logo" aria-label="Escola do Trabalhador 4.0">
+              <img src="https://www.google.com/s2/favicons?domain=ead.escoladotrabalhador40.com.br&sz=128" alt="" width="46" height="46">
+              <span class="course-logo-text">Escola do Trabalhador 4.0</span>
+            </div>
+            <h3>Escola do Trabalhador 4.0</h3>
+            <p>Cursos de informática, produtividade e tecnologia.</p>
+            <a class="course-button" href="https://ead.escoladotrabalhador40.com.br/" target="_blank" rel="noopener noreferrer">Conhecer cursos <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+
+        <p class="courses-disclaimer">As condições, inscrições e formas de certificação podem variar em cada plataforma. Confira sempre as informações diretamente no site oficial da instituição.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">v<span>+</span></span><span>voa<span>mais</span></span></a><p>Conhecimento. Oportunidades. Você.</p></div>
+      <nav class="footer-links" aria-label="Links do rodapé"><a href="index.html#sobre">Sobre</a><a href="pages/privacidade.html">Privacidade</a><a href="pages/termos.html">Termos de uso</a></nav>
+      <a class="back-top" href="#">Voltar ao topo <span>✳</span></a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="current-year"></span> VoaMais.</span><span>Um passo de cada vez.</span></div>
+  </footer>
+</body>
+</html>
