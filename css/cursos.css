@@ -16,6 +16,8 @@
 .course-card:nth-child(6) { --card-color: #F0E7F3; --card-hover: #E9DCF0; --button-bg: #FBF8FC; --button-border: #C6AFCC; --button-text: #755E7B; --button-hover: #E2D3E8; }
 .course-card:nth-child(7) { --card-color: #E9F0E8; --card-hover: #DAE7D7; --button-bg: #FBFDFB; --button-border: #A8C0AA; --button-text: #5D765F; --button-hover: #D2E2D1; }
 .course-card:nth-child(8) { --card-color: #E8F0F4; --card-hover: #D8E7EF; --button-bg: #FAFCFD; --button-border: #A8BECC; --button-text: #5E7788; --button-hover: #D1E2EC; }
+.course-card:nth-child(9) { --card-color: #F3EAE4; --card-hover: #EDDED3; --button-bg: #FFFDFC; --button-border: #CDAE9E; --button-text: #816353; --button-hover: #EAD4C5; }
+.course-card:nth-child(10) { --card-color: #E9F0E8; --card-hover: #DAE7D7; --button-bg: #FBFDFB; --button-border: #A8C0AA; --button-text: #5D765F; --button-hover: #D2E2D1; }
 .course-card:hover { transform: translateY(-5px); border-color: rgb(34 36 58 / 12%); background: var(--card-hover); box-shadow: 0 14px 28px rgb(34 36 58 / 9%); }
 .course-card:focus-within { border-color: var(--button-border); }
 .course-logo { height: 74px; display: flex; align-items: center; gap: 10px; margin-bottom: 13px; padding: 10px 11px; border-radius: 12px; background: rgb(255 255 255 / 68%); }
