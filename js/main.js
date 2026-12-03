@@ -32,7 +32,7 @@ document.querySelector("#current-year").textContent = new Date().getFullYear();
   // >>> CONFIGURE AQUI: URL do seu backend que recebe o feedback (POST, JSON).
   // Enquanto estiver vazio, os feedbacks ficam salvos só no navegador (modo teste).
   // Exemplo: var ENDPOINT = "https://formspree.io/f/xxxxxxxx";
-  var ENDPOINT = "https://formspree.io/f/mkjbwbaz";
+  var ENDPOINT = "https://formspree.io/f/xgaywzwk";
 
   var nota = 0;
   var $ = function (id) { return document.getElementById(id); };
