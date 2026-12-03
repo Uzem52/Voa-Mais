@@ -545,3 +545,58 @@ h2 { margin-bottom: 0; font-size: clamp(30px, 3.4vw, 41px); line-height: 1.2; le
   from { transform: translate(0, 0); }
   to { transform: translate(-3px, 3px); }
 }
+
+  :root {
+    --fb-cor: #4f46e5;
+    --fb-cor-escura: #4338ca;
+    --fb-fundo: #ffffff;
+    --fb-texto: #1f2937;
+    --fb-borda: #d1d5db;
+  }
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 40px 20px; color: #1f2937; }
+
+  /* ====== WIDGET DE FEEDBACK (copie daqui) ====== */
+  #fb-botao {
+    position: fixed; right: 20px; bottom: 20px; z-index: 9998;
+    background: var(--fb-cor); color: #fff; border: 0; border-radius: 999px;
+    padding: 12px 20px; font: 600 15px system-ui, sans-serif; cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0,0,0,.25);
+  }
+  #fb-botao:hover { background: var(--fb-cor-escura); }
+
+  #fb-painel {
+    position: fixed; right: 20px; bottom: 78px; z-index: 9999;
+    width: 340px; max-width: calc(100vw - 40px);
+    background: var(--fb-fundo); color: var(--fb-texto);
+    border-radius: 14px; box-shadow: 0 10px 40px rgba(0,0,0,.28);
+    padding: 20px; font-family: system-ui, sans-serif; display: none;
+  }
+  #fb-painel.aberto { display: block; }
+  #fb-painel h3 { margin: 0 0 4px; font-size: 18px; }
+  #fb-painel p.sub { margin: 0 0 14px; font-size: 13px; color: #6b7280; }
+  #fb-fechar { position: absolute; top: 10px; right: 12px; background: none; border: 0; font-size: 22px; cursor: pointer; color: #6b7280; }
+
+  .fb-estrelas { display: flex; gap: 4px; margin-bottom: 12px; }
+  .fb-estrelas button {
+    background: none; border: 0; font-size: 28px; cursor: pointer;
+    color: #d1d5db; padding: 0; line-height: 1;
+  }
+  .fb-estrelas button.ativa { color: #f59e0b; }
+
+  #fb-painel label { display: block; font-size: 13px; font-weight: 600; margin: 10px 0 4px; }
+  #fb-painel select, #fb-painel textarea, #fb-painel input[type=email] {
+    width: 100%; box-sizing: border-box; border: 1px solid var(--fb-borda);
+    border-radius: 8px; padding: 9px 10px; font: 14px system-ui, sans-serif;
+    background: #fff; color: var(--fb-texto);
+  }
+  #fb-painel textarea { min-height: 90px; resize: vertical; }
+  #fb-enviar {
+    width: 100%; margin-top: 14px; background: var(--fb-cor); color: #fff;
+    border: 0; border-radius: 8px; padding: 11px; font: 600 15px system-ui, sans-serif; cursor: pointer;
+  }
+  #fb-enviar:hover { background: var(--fb-cor-escura); }
+  #fb-enviar:disabled { opacity: .6; cursor: default; }
+  #fb-msg { margin-top: 10px; font-size: 13px; min-height: 18px; }
+  #fb-msg.erro { color: #b91c1c; }
+  #fb-msg.ok { color: #15803d; }
+  /* ====== FIM DO WIDGET CSS ====== */

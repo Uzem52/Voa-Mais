@@ -137,7 +137,7 @@
       </div>
     </section>
 
-   
+
     <section class="section section-proa" aria-labelledby="proa-title">
       <div class="container">
         <div class="proa-highlight">
@@ -338,6 +338,32 @@
     </form>
   </div>
 </dialog>
+<button id="fb-botao" aria-haspopup="dialog">💬 Feedback</button>
+
+<div id="fb-painel" role="dialog" aria-label="Enviar feedback">
+  <button id="fb-fechar" aria-label="Fechar">×</button>
+  <h3>Sua opinião importa</h3>
+  <p class="sub">Conte pra gente o que você achou do site.</p>
+
+  <div class="fb-estrelas" id="fb-estrelas" aria-label="Nota de 1 a 5"></div>
+
+  <label for="fb-tipo">Tipo de feedback</label>
+  <select id="fb-tipo">
+    <option value="elogio">👍 Elogio</option>
+    <option value="sugestao">💡 Sugestão</option>
+    <option value="problema">🐞 Problema / bug</option>
+    <option value="outro">Outro</option>
+  </select>
+
+  <label for="fb-texto">Mensagem</label>
+  <textarea id="fb-texto" placeholder="Escreva aqui..."></textarea>
+
+  <label for="fb-email">E-mail (opcional)</label>
+  <input type="email" id="fb-email" placeholder="seu@email.com">
+
+  <button id="fb-enviar">Enviar feedback</button>
+  <div id="fb-msg" role="status"></div>
+</div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
